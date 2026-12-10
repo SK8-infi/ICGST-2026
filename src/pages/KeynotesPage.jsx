@@ -12,6 +12,9 @@ export default function KeynotesPage() {
 
             <section className="py-8 md:py-10">
                 <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col gap-8">
+                    <h2 className="text-2xl md:text-3xl font-bold text-neutral-900 text-center">
+                        Keynotes Delivered at ICGST-2026
+                    </h2>
                     {keynoteTalks.map((talk) => (
                         <KeynoteCard key={talk.id} talk={talk} />
                     ))}
